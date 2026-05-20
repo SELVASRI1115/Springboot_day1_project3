@@ -1,0 +1,29 @@
+```gitignore id="m7x2qp"
+# Maven target folder
+target/
+
+# Compiled class files
+*.class
+
+# Log files
+*.log
+
+# VS Code files
+.vscode/
+
+# IntelliJ IDEA files
+.idea/
+*.iml
+
+# Eclipse files
+.project
+.classpath
+.settings/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Maven wrapper
+.mvn/wrapper/maven-wrapper.jar
+```
